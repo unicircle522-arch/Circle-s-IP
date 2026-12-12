@@ -99,11 +99,11 @@ Circle Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中文文�
 
 ## 安装
 
-克隆仓库：
+克隆仓库，并把文件夹命名为 skill 的名字：
 
 ```bash
-git clone https://github.com/unicircle522-arch/Circle-IP.git
-cd Circle-IP
+git clone https://github.com/unicircle522-arch/Circle-s-IP.git circle-illustrations
+cd circle-illustrations
 ```
 
 复制 skill 到 Codex skills 目录：
@@ -182,50 +182,45 @@ Use $circle-illustrations 帮我编辑这张图，去掉左上角的"流程图"�
 ├── README.md
 ├── LICENSE
 ├── NOTICE.md
-├── examples/
-│   ├── images/
-│   │   ├── 01-receipt-machine.png
-│   │   ├── 02-broken-belt.png
-│   │   ├── 03-lay-bricks.png
-│   │   ├── 04-too-many.png
-│   │   └── ...
-│   └── prompts.md
-└── circle-illustrations/
-    ├── SKILL.md
-    ├── agents/
-    │   └── openai.yaml
-    ├── assets/
-    │   ├── ip-references/          # 角色参考图资产：立绘底稿＋核对基准
-    │   │   ├── README.md
-    │   │   ├── 01-main.png
-    │   │   ├── 02-hair.png
-    │   │   ├── 03-eyes.png
-    │   │   ├── 04-hands.png
-    │   │   ├── 05-mouth-brow.png
-    │   │   ├── 06-outfit-proportion.png
-    │   │   ├── 07-four-views.png
-    │   │   ├── 08-palette.png
-    │   │   ├── 09-emotion-12.png
-    │   │   ├── 10-messycraft-palette.jpg
-    │   │   ├── 11-eye-expressions-12.png
-    │   │   ├── 12-standee-transparent.png
-    │   │   └── 13-emotion-transparent/
-    │   └── examples/
-    └── references/
-        ├── style-dna.md
-        ├── circle-ip.md
-        ├── composition-patterns.md
-        ├── prompt-template.md
-        └── qa-checklist.md
+├── SKILL.md
+├── agents/
+│   └── openai.yaml
+├── assets/
+│   ├── ip-references/          # 角色参考图资产：立绘底稿＋核对基准
+│   │   ├── README.md
+│   │   ├── 01-main.png
+│   │   ├── 02-hair.png
+│   │   ├── 03-eyes.png
+│   │   ├── 04-hands.png
+│   │   ├── 05-mouth-brow.png
+│   │   ├── 06-outfit-proportion.png
+│   │   ├── 07-four-views.png
+│   │   ├── 08-palette.png
+│   │   ├── 09-emotion-12.png
+│   │   ├── 10-messycraft-palette.jpg
+│   │   ├── 11-eye-expressions-12.png
+│   │   ├── 12-standee-transparent.png
+│   │   └── 13-emotion-transparent/
+│   └── examples/
+├── references/
+│   ├── style-dna.md
+│   ├── circle-ip.md
+│   ├── composition-patterns.md
+│   ├── prompt-template.md
+│   └── qa-checklist.md
+└── examples/
+    ├── images/
+    │   ├── 01-receipt-machine.png
+    │   ├── 02-broken-belt.png
+    │   ├── 03-lay-bricks.png
+    │   ├── 04-too-many.png
+    │   └── ...
+    └── prompts.md
 ```
 
-真正需要安装到 Codex 的是子目录：
+整个仓库就是 skill 本体：仓库根目录下的 `SKILL.md`、`agents/`、`assets/` 和 `references/` 要放在同一个文件夹里安装，不要拆开。
 
-```text
-circle-illustrations/
-```
-
-根目录的 README、LICENSE、NOTICE 和 examples 是 GitHub 分享文档。
+根目录的 README、LICENSE、NOTICE 和 `examples/` 是说明和示例，不参与 skill 运行。
 
 ---
 
