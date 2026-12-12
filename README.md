@@ -110,7 +110,7 @@ cd circle-illustrations
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-cp -R ./circle-illustrations "${CODEX_HOME:-$HOME/.codex}/skills/"
+cp -R . "${CODEX_HOME:-$HOME/.codex}/skills/circle-illustrations"
 ```
 
 安装后，在 Codex 里使用：
